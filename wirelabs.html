@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<link rel="icon" href="fa11en.svg" type="image/svg+xml">
+<title>Wirelabs • Fa11en</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(#d4e5f1,#f0f5f8 420px);min-height:100vh;color:#32475a;font:14px/1.55 Verdana,sans-serif}main{width:min(710px,95%);margin:7vh auto;background:white;border:1px solid #90aec3;border-radius:10px;overflow:hidden;box-shadow:0 4px 15px #20446826}header{background:linear-gradient(#50b6ed,#258bcc 49%,#1278bb 50%,#09568e);color:white;padding:15px 5%;text-shadow:0 2px 2px #064476;display:flex;align-items:center;justify-content:space-between}h1{font:bold italic 42px Arial;margin:0;letter-spacing:-2px}header a{color:white;font-weight:bold;font-size:12px}p{margin:20px 5%}h2,footer{background:linear-gradient(white,#dee9f1);border-block:1px solid #b9cfde;padding:7px 5%;font:bold 14px Verdana;color:#315775;margin:0}article{margin:0 5%;padding:24px 0;display:flex;align-items:center;gap:18px}article+article{border-top:1px dotted #adc1cc}article>svg{flex:none;width:54px;height:54px;border-radius:12px;background:linear-gradient(#ffffff70,transparent 49%,#0001 50%,#0002),var(--c);box-shadow:inset 0 0 0 1px #0003,0 2px 3px #0002;stroke:white;stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}h3{font:bold 21px Arial;color:#155e95;margin:0 0 4px}.buttons{display:flex;gap:7px;flex:none;margin-left:auto;flex-wrap:wrap}.download{color:#245313;background:linear-gradient(#f3ffe9,#bee492);border-color:#83b25b}.download:hover{background:#d4f6ae}article a{white-space:nowrap;background:linear-gradient(#fff,#d7e8f5);border:1px solid #90afc7;border-radius:5px;padding:6px 11px;color:#095992;font:bold 12px Verdana;text-decoration:none}article a:hover{background:#cceaff;text-decoration:underline}footer{font:11px Verdana;border-bottom:none;text-align:center}@media(max-width:660px){main{margin:12px auto}article{display:grid;grid-template-columns:44px 1fr;gap:10px}article>svg{width:44px;height:44px;align-self:start}.buttons{grid-column:2;margin:0}article a{padding:9px 10px}}
+
+h3 small{font:normal 13px Verdana;color:#567187;white-space:nowrap}
+.meta{display:flex;align-items:center;gap:5px 12px;flex-wrap:wrap;margin-top:9px;font-size:12px;color:#466078}
+.meta span{display:inline-flex;gap:4px;align-items:center}
+.meta svg{width:15px;height:16px}
+.meta a,.news a{color:#12659c;background:none;margin:0;padding:0;border:none;font:inherit;text-decoration:underline}
+.meta a:hover,.news a:hover{color:#063b63;background:none}
+.news{font-size:13px;margin:12px 5% 16px}
+.news div{display:flex;gap:12px;margin:5px 0}
+.news time{color:#466078;white-space:nowrap}
+dialog{border:1px solid #517594;border-radius:8px;padding:0;max-width:95vw;color:#174b70}
+dialog::backdrop{background:#102e47bb}
+dialog img{display:block;max-width:94vw;max-height:78vh;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:linear-gradient(white,#d7e8f5)}
+dialog button{font:bold 13px Verdana;color:#16507b;background:white;border:1px solid #90afc7;border-radius:4px;padding:5px 9px;cursor:pointer}
+@media(max-width:370px){.buttons{grid-column:1/-1;justify-content:center}}
+
+main{width:min(940px,95%);margin:4vh auto}
+.layout{display:grid;grid-template-columns:202px minmax(0,1fr)}
+nav{background:linear-gradient(90deg,#f6fbff,#e5eff7);border-right:1px solid #b6cbdd}
+nav a,summary{display:block;padding:12px 15px;border-bottom:1px solid #c5d7e4;color:#175989;text-decoration:none;font:bold 14px Verdana}
+nav small{display:block;font:11px/1.5 Verdana;color:#44627b;margin-top:3px}
+nav a:hover,nav a[aria-current]{background:linear-gradient(#e0f3ff,#beddf5);box-shadow:inset 4px 0 #258bcc}
+nav summary{display:none}
+nav details:not([open])>div{display:block}
+nav .archived{font:bold 11px Verdana;color:#576d7b;padding:16px 15px 4px}
+h3 a.name{background:none;padding:0;margin:0;border:none;font:inherit;color:inherit}
+h3 a.name:hover{background:none}
+section{min-width:0}
+section p a,figure a{color:#125e96}
+.gallery{display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap;margin:20px 5%}
+figure{margin:0;flex:1 1 210px;max-width:100%;font:12px/1.5 Verdana}
+figure img{border:1px solid #9bb6c8;display:block;width:100%;height:145px;object-fit:contain;background:#edf3f8;margin-bottom:6px;cursor:zoom-in}
+@media(min-width:921px){nav details::details-content{content-visibility:visible}}
+@media(max-width:920px){.layout{display:block}nav summary{display:list-item;cursor:pointer}nav details:not([open])>div{display:none}nav{border:0}}
+</style>
+<main><header><h1>Fa11en</h1><a href="https://github.com/SlopperMcSloppington">My GitHub »</a></header>
+<div class="layout"><nav aria-label="Applications"><details open><summary>Applications</summary><div><a href="index.html">Home</a><a href="wiredrop.html">WireDrop<small>One-time file transfers</small></a><a aria-current="page" href="wirelabs.html">Wirelabs<small>Encrypted LAN chat</small></a><a href="xiscord.html">XisCord-Bot<small>Discord bot desktop client</small></a><div class="archived">Deprecated</div><a href="wireline.html">Wireline<small>Original LAN messenger</small></a></div></details></nav><script>const menu=document.querySelector("details"),wide=matchMedia("(min-width:921px)");function sizeMenu(){menu.open=wide.matches}sizeMenu();wide.addEventListener("change",sizeMenu)</script><section><article id="wirelabs"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#70ac26"><path d="M5 6h22v16H14l-7 5v-5H5z M13 13v-2a3 3 0 0 1 6 0v2 M12 13h8v6h-8z"/></svg><div><h3>Wirelabs <small>v0.2.2</small></h3>Chat one-on-one or bring up to 15 people together in an encrypted group chat on your local network. Pick a nickname and invite a friend. Wirelabs works without an account or internet connection and saves no chat history.<div class="meta"><span><svg aria-hidden="true" viewBox="0 0 16 16" fill="#227cb7"><path d="M1 3l6-1v5.5H1zM8 1.8l7-1v6.7H8zM1 8.5h6V14l-6-1zM8 8.5h7v6.7l-7-1z"/></svg>Windows</span><span><svg aria-hidden="true" viewBox="0 0 18 20"><path fill="#304252" d="M5 6Q5 0 9 0T13 6C13 9 18 12 16 16Q9 20 2 16C0 12 5 9 5 6"/><ellipse cx="9" cy="12" rx="4.6" ry="5.4" fill="white"/><path fill="#efa628" d="M6 6L9 4.5 12 6 9 8zM1 18l3-3 4 3-1 1H1zM17 18l-3-3-4 3 1 1h6z"/><path stroke="white" stroke-width="1.5" d="M7.5 3v1.5M10.5 3v1.5"/></svg>Linux</span><a href="wirelabs.png" aria-label="Wirelabs screenshot">View screenshot</a></div></div><div class="buttons"><a class="download" aria-label="Download Wirelabs" href="https://github.com/SlopperMcSloppington/Wirelabs/releases/latest">Download</a><a aria-label="Wirelabs on GitHub" href="https://github.com/SlopperMcSloppington/Wirelabs">GitHub »</a></div></article><h2>Chat with a friend or host a group</h2><p>Wirelabs builds on Wireline with encrypted conversations, invitations and identity checks. It works without internet access, makes no notification sounds and keeps no saved chat history. Groups can include up to 15 people, counting the host.</p><h2>Screenshots</h2><div class="gallery"><figure><a href="wirelabs.png" aria-label="Wirelabs — Direct chat and invitations"><img src="wirelabs.png" alt="Direct chat and invitations">Direct chat and invitations</a></figure><figure><a href="modes.png" aria-label="Wirelabs — Hosting and joining groups"><img src="modes.png" alt="Hosting and joining groups">Hosting and joining groups</a></figure></div><h2>Getting started</h2><p>Choose a nickname on each device. The recipient or host clicks <b>Invite</b> and enters the joining computer’s local IP. The invitation lasts 90 seconds and works once. The other person connects using the recipient’s address and port.</p><p>For direct messages, compare the codes in <b>Verify</b> over a separate trusted channel. Group hosts can read messages. Use a verified group to check each member. This is experimental software for trusted local networks.</p><h2>System requirements</h2><p>Windows 7 or later, or Linux x86-64 with glibc 2.39 or later and X11 or XWayland. Use v0.2.2 on all devices.</p><p><a href="index.html">« Back to all applications</a></p></section></div><footer>© Fa11en &nbsp;•&nbsp; Last updated <time datetime="2026-12-31">31 December 2026</time></footer></main>
+<dialog aria-labelledby="caption"><form method="dialog"><strong id="caption"></strong><button autofocus>Close ×</button></form><img alt=""></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+if(viewer.showModal)document.querySelectorAll('.meta a,.gallery a').forEach(link=>link.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ const img=viewer.querySelector('img');
+ img.src=link.href;
+ img.alt=link.getAttribute('aria-label');
+ document.getElementById('caption').textContent=img.alt;
+ viewer.showModal();
+});
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+</script></html>
