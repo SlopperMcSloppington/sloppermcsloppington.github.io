@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<link rel="icon" href="fa11en.svg" type="image/svg+xml">
+<title>About me • Fa11en</title>
+<link rel="stylesheet" href="aero.css?v=9"><link rel="alternate" type="application/rss+xml" title="Fa11en news" href="feed.xml">
+<main><header><h1>Fa11en</h1><a href="https://github.com/SlopperMcSloppington">My GitHub »</a></header><div class="tabs" role="navigation" aria-label="Main"><a href="index.html">Home</a><a href="index.html#software">Software</a><a href="news.html">News</a><a href="about.html">About</a><a href="feed.xml" aria-label="RSS feed" title="Subscribe to software news"><svg viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#ec7107"/><circle cx="4" cy="12" r="1.5" fill="white"/><path fill="none" stroke="white" stroke-width="2" d="M3 7q6 0 6 6M3 3q10 0 10 10"/></svg><span>RSS</span></a></div><script>function tabState(){const area='#about';document.querySelectorAll('.tabs a').forEach(a=>a.classList.toggle('active',(a.getAttribute('href')==='about.html'?'#about':a.getAttribute('href')==='news.html'?'#news':a.hash||'#home')===area&&!a.href.endsWith('.xml')))}tabState();window.addEventListener('hashchange',tabState)</script>
+<div class="layout"><nav aria-label="Applications"><details open><summary>Applications</summary><div><div class="sidehead">Applications</div><a href="wiredrop.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#168edd"><path d="M16 5v14m-6-6 6 6 6-6 M5 19v6q0 2 2 2h18q2 0 2-2v-6"/></svg>WireDrop<small>One-time file transfers</small></a><a href="wirelabs.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#70ac26"><path d="M5 6h22v16H14l-7 5v-5H5z M13 13v-2a3 3 0 0 1 6 0v2 M12 13h8v6h-8z"/></svg>Wirelabs<small>Encrypted LAN chat</small></a><a href="xiscord.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#8064cb"><path d="M6 10h20v15H6z M16 6v4M15 5h2M3 15v5m26-5v5M11 15v2m10-2v2m-8 4h6"/></svg>XisCord-Bot<small>Discord bot desktop client</small></a><div class="archived">Deprecated</div><a href="wireline.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#788997"><path d="M5 7h22v15H15l-7 5v-5H5z M10 12h12 M10 17h8"/></svg>Wireline<small>Original LAN messenger</small></a></div></details></nav><script>const menu=document.querySelector("details"),wide=matchMedia("(min-width:921px)");function sizeMenu(){menu.open=wide.matches}sizeMenu();if(wide.addEventListener)wide.addEventListener("change",sizeMenu);else wide.addListener(sizeMenu)</script><section><h2 id="about">About me</h2>
+<p>I’m Fa11en. I like keeping older computers useful. I build small desktop tools with familiar controls, and I’m especially fond of software that works over a local network without asking you to sign up for anything.</p><p><a href="index.html#software">Browse my software</a> · <a href="news.html">Read the latest news</a></p></section></div><footer><div class="badges"><a href="https://www.mozilla.org/firefox/"><img src="get-firefox.gif" width="88" height="31" alt="Get Firefox"></a><a href="https://pages.github.com/"><img src="github-pages.jpg" width="88" height="31" alt="Powered by GitHub Pages"></a><span hidden class="visits" title="Visits on this browser, counted after 30 minutes away">Your visits <b></b></span></div>© Fa11en &nbsp;•&nbsp; Last updated <time datetime="2027-01-01">1 January 2027</time></footer>
+<script>
+try{
+ const now=Date.now(), data=JSON.parse(localStorage.getItem('fa11enVisits')||'{}');
+ let count=Number(data.count)||0;
+ if(!data.last||now-data.last>=1800000)count++;
+ localStorage.setItem('fa11enVisits',JSON.stringify({count,last:now}));
+ const badge=document.querySelector('.visits');
+ badge.querySelector('b').textContent=String(count).padStart(6,'0');
+ badge.hidden=false;
+}catch(e){}
+</script></main>
+<dialog aria-labelledby="caption"><form method="dialog"><strong id="caption"></strong><button autofocus>Close ×</button></form><img alt=""></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+if(viewer.showModal)document.querySelectorAll('.meta a,.gallery a').forEach(link=>link.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ const img=viewer.querySelector('img');
+ img.src=link.href;
+ img.alt=link.getAttribute('aria-label');
+ document.getElementById('caption').textContent=img.alt;
+ viewer.showModal();
+});
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+</script></html>
