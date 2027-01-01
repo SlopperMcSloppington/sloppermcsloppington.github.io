@@ -1,0 +1,13 @@
+Tux by Larry Ewing (lewing@isc.tamu.edu), made with The GIMP.
+https://commons.wikimedia.org/wiki/File:Tux.png
+Tux mirror
+https://github.com/Fluid-CAD/FluidCAD/blob/HEAD/website/static/img/landing/linux-tux.png
+
+Windows 7 flag (Microsoft Windows 2009 artwork)
+https://github.com/metasequoiaime/msime-web/blob/HEAD/apps/web/public/img/icons/windows7.png
+
+Get Firefox web button
+https://github.com/Trivernis/website-frontend/blob/HEAD/static/buttons/get_firefox.gif
+
+Powered by GitHub Pages web button
+https://github.com/godzhoe/soupy/blob/HEAD/assets/pictures/88x31/githubpgaes.jpg
