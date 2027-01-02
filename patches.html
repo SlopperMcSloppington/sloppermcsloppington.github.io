@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang=en><head><meta charset=utf-8><meta http-equiv="X-UA-Compatible" content="IE=edge"><script>if(!window.CSS || !CSS.supports || !CSS.supports("display","grid") || !("open" in document.createElement("details")))document.documentElement.className="legacy";</script><meta name=viewport content="width=device-width,initial-scale=1">
+<link rel="icon" href="fa11en.svg" type="image/svg+xml">
+<title>XisCord-Bot patch notes • Fa11en</title>
+<link rel="stylesheet" href="aero.css?v=12"><link rel="alternate" type="application/rss+xml" title="Fa11en news" href="feed.xml">
+<style>
+.changes{margin:14px 5% 19px;padding:0;list-style:none}
+.changes li{padding:7px 0}
+.changes li+li{border-top:1px dotted #abc}
+.changes strong,.changes a{color:#105c92}
+.changes time{white-space:nowrap;color:#476580;font-size:12px}
+section p{margin:14px 5%}
+</style></head><body><main><header><h1>Fa11en</h1><a href="https://github.com/SlopperMcSloppington">My GitHub »</a></header><div class="tabs" role="navigation" aria-label="Main"><a href="index.html">Home</a><a href="index.html#software">Software</a><a href="news.html">News</a><a href="about.html">About</a><a href="feed.xml" aria-label="RSS feed" title="Subscribe to software news"><svg viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#ec7107"/><circle cx="4" cy="12" r="1.5" fill="white"/><path fill="none" stroke="white" stroke-width="2" d="M3 7q6 0 6 6M3 3q10 0 10 10"/></svg><span>RSS</span></a></div><script>function tabState(){var links=document.querySelectorAll('.tabs a'),i,selected=2;for(i=0;i<links.length;i++)links[i].className=i===selected?'active':'';}tabState();if(window.addEventListener)window.addEventListener('hashchange',tabState);</script>
+<div class="layout"><nav aria-label="Applications"><details open><summary>Applications</summary><div><div class="sidehead">Applications</div><a href="wiredrop.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#168edd" data-color="#168edd"><path d="M16 5v14m-6-6 6 6 6-6 M5 19v6q0 2 2 2h18q2 0 2-2v-6"/></svg>WireDrop<small>One-time file transfers</small></a><a href="wirelabs.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#70ac26" data-color="#70ac26"><path d="M5 6h22v16H14l-7 5v-5H5z M13 13v-2a3 3 0 0 1 6 0v2 M12 13h8v6h-8z"/></svg>Wirelabs<small>Encrypted LAN chat</small></a><a href="xiscord.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#8064cb" data-color="#8064cb"><path d="M6 10h20v15H6z M16 6v4M15 5h2M3 15v5m26-5v5M11 15v2m10-2v2m-8 4h6"/></svg>XisCord-Bot<small>Discord bot desktop client</small></a><div class="archived">Deprecated</div><a href="wireline.html"><svg aria-hidden="true" viewBox="0 0 32 32" style="--c:#788997" data-color="#788997"><path d="M5 7h22v15H15l-7 5v-5H5z M10 12h12 M10 17h8"/></svg>Wireline<small>Original LAN messenger</small></a></div></details></nav><script>(function(){if(document.documentElement.className==='legacy'||!window.matchMedia)return;var menu=document.querySelector('details'),wide=window.matchMedia('(min-width:921px)');function sizeMenu(){menu.open=wide.matches}sizeMenu();if(wide.addEventListener)wide.addEventListener('change',sizeMenu);else if(wide.addListener)wide.addListener(sizeMenu)})();</script><section>
+<h2>XisCord-Bot patch notes</h2>
+<p><a href="xiscord.html">XisCord-Bot</a> for Void Linux · <a href="https://github.com/SlopperMcSloppington/XisCord-Bot/releases/latest">Download v3.0.4 stable</a> · <a href="https://github.com/SlopperMcSloppington/XisCord-Bot/tree/feature/bot-dms">Preview source</a></p>
+<h2 id="dm-3">3.0.5-dm.3 preview · <time datetime="2027-01-02">2 January 2027</time></h2>
+<ul class="changes">
+<li><strong>Join voice without typing a code.</strong> Click a voice channel. Audio starts when DAVE encryption is ready and the encrypted group matches both Discord participant lists. Your microphone starts unmuted unless you choose Join muted or push-to-talk.</li>
+<li><strong>Choose how to check identities.</strong> Automatic calls show <b>Encrypted</b> and rely on Discord to identify participants. You can compare the call privacy code in Voice settings over a separate trusted channel.</li>
+<li><strong>Require codes for a bot.</strong> Before joining, open Voice settings and tick <b>Require participant codes before audio</b>. XisCord remembers that choice for the bot. The call shows <b>Verified</b> after every participant’s code matches. Changes to the group require a fresh check.</li>
+</ul>
+<p><a href="https://github.com/SlopperMcSloppington/XisCord-Bot/blob/feature/bot-dms/BUILDING.md">Build instructions</a> · <a href="news.html#xiscord-dm-3">Development log</a></p>
+<h2 id="dm-2">3.0.5-dm.2 preview · <time datetime="2027-01-02">2 January 2027</time></h2>
+<ul class="changes">
+<li><strong>GIF playback.</strong> GIFs now decode one frame at a time in the background. Playback stops after one pass or 15 seconds, whichever comes first.</li>
+<li><strong>Private settings and logs.</strong> XisCord checks folder permissions and keeps using the same private folder even if it gets renamed.</li>
+<li><strong>Voice checks.</strong> This build required each caller’s verification code before audio started. The next preview made that step optional.</li>
+</ul>
+<h2 id="dm-1">3.0.5-dm.1 preview · <time datetime="2027-01-01">1 January 2027</time></h2>
+<p>Added one-to-one direct messages for bot accounts. Click the envelope to open the inbox, press <b>Ctrl+N</b> to enter a user ID, or choose <b>Message author</b> on a server message. You can stay in voice while replying. Reopen older chats by user ID after signing in again.</p>
+<h2 id="stable">Stable releases</h2>
+<ul class="changes">
+<li><a href="https://github.com/SlopperMcSloppington/XisCord-Bot/releases/tag/v3.0.4"><b>3.0.4</b></a> · <time datetime="2026-12-30">30 December 2026</time><br>Reduced idle voice activity, reused chat elements and calculated attachment checksums while copying files.</li>
+<li><a href="https://github.com/SlopperMcSloppington/XisCord-Bot/releases/tag/v3.0.3"><b>3.0.3</b></a> · <time datetime="2026-12-30">30 December 2026</time><br>Kept the same file copy for preview, upload and retry. Added a timeout for voice encryption setup and recovery.</li>
+<li><a href="https://github.com/SlopperMcSloppington/XisCord-Bot/releases/tag/v3.0.2"><b>3.0.2</b></a> · <time datetime="2026-12-29">29 December 2026</time><br>Fixed missing voice avatars and kept messages readable by showing emoji as text labels such as <code>:heart:</code>.</li>
+<li><a href="https://github.com/SlopperMcSloppington/XisCord-Bot/releases/tag/v3.0.1"><b>3.0.1</b></a> · <time datetime="2026-12-29">29 December 2026</time><br>Kept the microphone muted on retries and improved chat updates after reconnecting.</li>
+<li><a href="https://github.com/SlopperMcSloppington/XisCord-Bot/releases/tag/v3.0.0"><b>3.0.0</b></a> · <time datetime="2026-12-29">29 December 2026</time><br>Brought back the compact sign-in screen and moved voice channels below the text channel list.</li>
+</ul>
+<p><a href="xiscord.html">« Back to XisCord-Bot</a> · <a href="news.html">All news</a></p>
+</section></div><footer><div class="badges"><a href="https://www.mozilla.org/firefox/"><img src="get-firefox.gif" width="88" height="31" alt="Get Firefox"></a><a href="https://pages.github.com/"><img src="github-pages.jpg" width="88" height="31" alt="Powered by GitHub Pages"></a><span hidden class="visits" title="Visits on this browser, counted after 30 minutes away">Your visits <b></b></span></div>© Fa11en &nbsp;•&nbsp; Last updated <time datetime="2027-01-02">2 January 2027</time></footer>
+<script>
+try{
+ var now=Date.now(), data=JSON.parse(localStorage.getItem('fa11enVisits')||'{}');
+ var count=Number(data.count)||0;
+ if(!data.last||now-data.last>=1800000)count++;
+ localStorage.setItem('fa11enVisits',JSON.stringify({count:count,last:now}));
+ var badge=document.querySelector('.visits');
+ badge.querySelector('b').textContent=count<100000?('000000'+count).slice(-6):String(count);
+ badge.removeAttribute("hidden");
+}catch(e){}
+</script></main>
+</body></html>
